@@ -1,0 +1,22 @@
+VARGAS INSTALACIONES - PROYECTO PARA GENERAR APK
+
+Este ZIP contiene el HTML mejorado dentro de una aplicación Android WebView.
+Este entorno no dispone del Android SDK ni Gradle, por lo que no se pudo compilar el APK aquí.
+Se incluye una compilación automática en GitHub Actions.
+
+PASOS:
+1. Entra a https://github.com/ y crea una cuenta o inicia sesión.
+2. Crea un repositorio nuevo llamado VargasInstalacionesAndroid.
+3. Descomprime este ZIP en el computador.
+4. Sube TODOS los archivos y carpetas al repositorio, incluida .github.
+5. Abre la pestaña Actions y espera a que termine "Construir APK Vargas Instalaciones".
+6. Entra a la ejecución completada y descarga el artefacto "Vargas-Instalaciones-APK".
+7. Descomprime el artefacto: contiene app-debug.apk.
+8. Pasa app-debug.apk al teléfono Android y ábrelo para instalar.
+
+NOTAS:
+- Se necesita Internet para compilar y para cargar la librería html2pdf usada por el HTML.
+- Los presupuestos quedan guardados localmente en la aplicación. Usa la función de respaldo para conservar copias.
+- La descarga PDF se guarda en Descargas. Para WhatsApp, si no aparece la opción de compartir el archivo,
+  adjunta manualmente el PDF descargado.
+- Es una versión APK de prueba (debug), no una publicación de Google Play.
