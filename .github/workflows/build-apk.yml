@@ -20,8 +20,7 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-      - name: Configurar Android
-        uses: android-actions/setup-android@v3
+      
 
       - name: Generar APK
         run: |
